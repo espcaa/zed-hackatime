@@ -23,7 +23,7 @@ Multiple configuration options are available by editing your Zed settings file (
 
 ```json
 "lsp": {
-  "wakatime": {
+  "hackatime": {
     "initialization_options": {
       "api-key": "your-api-key",
       "api-url": "https://wakatime.com/api",
